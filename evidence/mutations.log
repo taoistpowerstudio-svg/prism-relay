@@ -1,0 +1,8 @@
+Node v22.24.0 | independent temporary copies | TAP counts
+Original | required | exit=0 pass=21 fail=0
+Original | hints | exit=0 pass=7 fail=0
+Starter hint | required | exit=0 pass=21 fail=0
+Starter hint | hints | exit=1 pass=0 fail=7 | starter TODO in every case
+Broken reflection | required | exit=1 pass=8 fail=13 | ERR_ASSERTION in All eight mirror interactions reflect toward the expected edge
+Any receiver unlocks | required | exit=1 pass=11 fail=10 | ERR_ASSERTION in Two hits on one receiver leave the other receiver dark
+PASS optional hint isolated, both rule defects detected by the required suite

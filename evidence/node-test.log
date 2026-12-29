@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: Level 1: every beam, shortest solution and shared mirrors from every position
+ok 1 - Level 1: every beam, shortest solution and shared mirrors from every position
+  ---
+  duration_ms: 1.694
+  type: 'test'
+  ...
+# Level 1: states=2, legal turns=2, winning orientations=1, minimum turns=1, shared mirrors per win=0
+# Subtest: Level 2: every beam, shortest solution and shared mirrors from every position
+ok 2 - Level 2: every beam, shortest solution and shared mirrors from every position
+  ---
+  duration_ms: 1.1555
+  type: 'test'
+  ...
+# Level 2: states=8, legal turns=24, winning orientations=1, minimum turns=2, shared mirrors per win=0
+# Subtest: Level 3: every beam, shortest solution and shared mirrors from every position
+ok 3 - Level 3: every beam, shortest solution and shared mirrors from every position
+  ---
+  duration_ms: 4.8934
+  type: 'test'
+  ...
+# Level 3: states=128, legal turns=896, winning orientations=8, minimum turns=3, shared mirrors per win=0
+# Subtest: Level 4: every beam, shortest solution and shared mirrors from every position
+ok 4 - Level 4: every beam, shortest solution and shared mirrors from every position
+  ---
+  duration_ms: 9.3131
+  type: 'test'
+  ...
+# Level 4: states=256, legal turns=2048, winning orientations=8, minimum turns=4, shared mirrors per win=0
+# Subtest: Level 5: every beam, shortest solution and shared mirrors from every position
+ok 5 - Level 5: every beam, shortest solution and shared mirrors from every position
+  ---
+  duration_ms: 16.0747
+  type: 'test'
+  ...
+# Level 5: states=512, legal turns=4608, winning orientations=1, minimum turns=5, shared mirrors per win=1
+# Subtest: Level 6: every beam, shortest solution and shared mirrors from every position
+ok 6 - Level 6: every beam, shortest solution and shared mirrors from every position
+  ---
+  duration_ms: 124.6899
+  type: 'test'
+  ...
+# Level 6: states=4096, legal turns=49152, winning orientations=1, minimum turns=6, shared mirrors per win=3
+# Subtest: Level 1: turn up to light the receiver, undo to close the gate
+ok 7 - Level 1: turn up to light the receiver, undo to close the gate
+  ---
+  duration_ms: 1.6319
+  type: 'test'
+  ...
+# Subtest: All eight mirror interactions reflect toward the expected edge
+ok 8 - All eight mirror interactions reflect toward the expected edge
+  ---
+  duration_ms: 0.2692
+  type: 'test'
+  ...
+# Subtest: Walls, targets and other emitters absorb incoming beams at cell centers
+ok 9 - Walls, targets and other emitters absorb incoming beams at cell centers
+  ---
+  duration_ms: 0.1415
+  type: 'test'
+  ...
+# Subtest: Two hits on one receiver leave the other receiver dark
+ok 10 - Two hits on one receiver leave the other receiver dark
+  ---
+  duration_ms: 0.0913
+  type: 'test'
+  ...
+# Subtest: A repeated cell and heading stops this beam only, including the closing point
+ok 11 - A repeated cell and heading stops this beam only, including the closing point
+  ---
+  duration_ms: 0.1454
+  type: 'test'
+  ...
+# Subtest: Returning to the emitter in a different direction can reach a target
+ok 12 - Returning to the emitter in a different direction can reach a target
+  ---
+  duration_ms: 0.0801
+  type: 'test'
+  ...
+# Subtest: Invalid and empty actions are harmless, and two turns still count as two actions
+ok 13 - Invalid and empty actions are harmless, and two turns still count as two actions
+  ---
+  duration_ms: 0.1461
+  type: 'test'
+  ...
+# Subtest: There are six boards, six replays and six sets of expected checkpoints
+ok 14 - There are six boards, six replays and six sets of expected checkpoints
+  ---
+  duration_ms: 0.0643
+  type: 'test'
+  ...
+# Subtest: Level 1: every replay step, undo and restart
+ok 15 - Level 1: every replay step, undo and restart
+  ---
+  duration_ms: 0.3856
+  type: 'test'
+  ...
+# Subtest: Level 2: every replay step, undo and restart
+ok 16 - Level 2: every replay step, undo and restart
+  ---
+  duration_ms: 0.2443
+  type: 'test'
+  ...
+# Subtest: Level 3: every replay step, undo and restart
+ok 17 - Level 3: every replay step, undo and restart
+  ---
+  duration_ms: 0.18
+  type: 'test'
+  ...
+# Subtest: Level 4: every replay step, undo and restart
+ok 18 - Level 4: every replay step, undo and restart
+  ---
+  duration_ms: 0.1238
+  type: 'test'
+  ...
+# Subtest: Level 5: every replay step, undo and restart
+ok 19 - Level 5: every replay step, undo and restart
+  ---
+  duration_ms: 0.1737
+  type: 'test'
+  ...
+# Subtest: Level 6: every replay step, undo and restart
+ok 20 - Level 6: every replay step, undo and restart
+  ---
+  duration_ms: 0.1845
+  type: 'test'
+  ...
+# Subtest: 1,000 deterministic turns: undo restores the full input and leaves it unchanged
+ok 21 - 1,000 deterministic turns: undo restores the full input and leaves it unchanged
+  ---
+  duration_ms: 9.0127
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 250.2696

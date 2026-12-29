@@ -1,0 +1,57 @@
+// Presentation only. Neither locale holds a copy of the puzzle state.
+window.PRISM_TEXT = {
+  en: {
+    lang:'中文', alternate:'zh-CN', options:'Game options', status:'Level status', actions:'Controls',
+    titles:['First Light','Return','Detour','Twin Stars','Confluence','Polar Night'],
+    devices:['Finder Scope','Mirror Mount','Observatory Dome','Binary Clock','Armillary Sphere','Great Refractor'],
+    result:['Star in focus','Mirror aligned','Shutters open','Orbits aligned','Rings in motion','Star chart complete'],
+    resting:['Out of focus','Off axis','Shutters closed','Orbits apart','Rings locked','Awaiting starlight'],
+    intro:[
+      'Tap the mirror to light the ring above.',
+      'Bounce the light down into the ring.',
+      'Find a route to the ring on the right.',
+      'Light both rings at once.',
+      'One mirror can steer two beams.',
+      'Light all three rings at the same time.'
+    ],
+    solved:['A star comes into focus.','The mirror catches the light.','The dome opens to the night sky.',
+      'The two stars line up.','The rings turn together.'],
+    end:n=>'All six restored · '+n+' moves in total',
+    hintText:'Turn the mirror inside the dotted gold ring.',
+    level:n=>'Level '+n, move:n=>n===1?'move':'moves', receivers:'Receivers lit',
+    buttons:['Undo','Reset','Hint','Next','Replay'], help:'How to play', close:'Close', resume:'Resume',
+    fullscreen:'Full screen', exit:'Exit full screen',
+    goal:'Light every ring at once to restore an instrument. Repair all six.',
+    legend:[['Source','Light follows the arrow. Beams can cross.'],['Mirror','Tap to rotate 90°. Either side reflects light.'],
+      ['Receiver','Any beam lights the star inside the ring.'],['Block','A block or another source stops a beam.']],
+    hintLabel:'Hints', hintStates:['Off','On'],
+    hintDetail:'Use Hint or H to see the next step in a shortest solution.',
+    more:'You can undo or reset after a win.',
+    keys:'Arrows select a mirror. Space or Enter turns it. Z undoes, R resets.', hintKey:' H shows a hint.',
+    label:(n,l,t)=>'Level '+n+'. '+l+' of '+t+' receivers lit.',
+    mirror:(r,c,up)=>' Mirror at row '+r+', column '+c+', rising to the '+(up?'right':'left')+'.'
+  },
+  'zh-CN': {
+    lang:'EN', alternate:'en', options:'游戏选项', status:'关卡状态', actions:'游戏操作',
+    titles:['初光','折返','越岭','双星','交汇','极夜'],
+    devices:['寻星镜','反射镜架','天文台穹顶','双星仪','浑仪','主望远镜'],
+    result:['对焦完成','镜架归位','穹顶已开启','双星合相','内外环联动','星图已连成'],
+    resting:['等待对焦','镜架偏移','穹顶闭合','双星分离','环轴锁定','等待星光'],
+    intro:['点击镜面，把光引向上方的接收器','让光连续转弯，照亮下方的圆环','让光绕过挡板，点亮右侧圆环',
+      '让两个圆环同时亮起','一面镜子能同时改变两束光的方向','同时点亮三颗星，唤醒天文台'],
+    solved:['寻星镜里，星光清晰了','反射镜架归位，光束对准了星空','穹顶缓缓打开，露出望远镜','两颗星在同一条线上相遇','浑仪的内外环一起转动了'],
+    end:n=>'六关全部完成 · 共用 '+n+' 步', hintText:'试着转动金色虚线圈里的镜面',
+    level:n=>'第 '+n+' 关', move:()=>'步', receivers:'已点亮的接收器',
+    buttons:['撤销','重置','提示','下一关','再玩一次'],help:'玩法说明',close:'关闭',resume:'继续游戏',
+    fullscreen:'全屏',exit:'退出全屏',
+    goal:'修复天文台的六件仪器。每关让所有接收器同时亮起，就能重新启动一件仪器。',
+    legend:[['光源','沿箭头方向发光。光束可以相交。'],['镜面','点一次旋转 90°，两面都能反射。'],
+      ['接收器','任意一束光照进圆环，中心的星就会点亮。'],['挡板','光碰到挡板或其他光源就会停下。']],
+    hintLabel:'解题提示', hintStates:['已关闭','已开启'],
+    hintDetail:'开启后，点「提示」或按 H 查看最优下一步。',
+    more:'解开后仍可撤销或重置。',
+    keys:'方向键选镜，空格或回车转镜。Z 撤销，R 重置。', hintKey:'H 提示。',
+    label:(n,l,t)=>'第'+n+'关，'+l+' 个接收器点亮，共 '+t+' 个。',
+    mirror:(r,c,up)=>'第'+r+'行第'+c+'列镜面，'+(up?'右上斜':'右下斜')
+  }
+};

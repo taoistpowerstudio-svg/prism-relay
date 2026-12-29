@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prism Relay · Starter</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="levels.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="preview.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <span class="brand" data-zh="起始工程">STARTER</span>
+        <h1 data-zh="折光迷阵">PRISM RELAY</h1>
+      </div>
+      <button id="language" type="button" lang="zh-CN" data-zh="English">中文</button>
+    </header>
+    <div class="workspace">
+      <figure>
+        <canvas id="board" width="640" height="640" role="img" aria-labelledby="caption"
+                data-zh="请在支持 Canvas 2D 的浏览器中打开。">Open in a browser that supports Canvas 2D.</canvas>
+        <figcaption id="caption" aria-live="polite"></figcaption>
+      </figure>
+      <aside>
+        <h2 data-zh="布局预览">Layout preview</h2>
+        <div id="choices" role="group" aria-label="Choose a layout">
+          <button type="button" aria-pressed="true" data-zh="空白棋盘">Blank board</button>
+        </div>
+        <dl aria-label="Legend and counts">
+          <div><dt><i class="source"></i><span data-zh="光源">Source</span></dt><dd id="sources"></dd></div>
+          <div><dt><i class="mirror"></i><span data-zh="镜面">Mirror</span></dt><dd id="mirrors"></dd></div>
+          <div><dt><i class="target"></i><span data-zh="接收器">Receiver</span></dt><dd id="targets"></dd></div>
+          <div><dt><i class="wall"></i><span data-zh="墙">Wall</span></dt><dd id="walls"></dd></div>
+        </dl>
+        <p lang="en">Static preview. Add rules in <code>engine.js</code> and controls in <code>preview.js</code>.</p>
+        <p lang="zh-CN" hidden>静态预览。在 <code>engine.js</code> 补齐规则，在 <code>preview.js</code> 接入游戏操作。</p>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

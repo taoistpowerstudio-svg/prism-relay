@@ -1,0 +1,279 @@
+v22.24.0 win32 x64
+edge Edg/159.0.4402.78 | isolated profile | page network offline
+Viewport 1280x800 DPR 1 mouse
+file:// starter only | engine.js index.html levels.js preview.js style.css
+Starter 0 | sources,mirrors,targets,walls = 0,0,0,0
+Starter 1 | sources,mirrors,targets,walls = 1,1,1,0
+Starter 2 | sources,mirrors,targets,walls = 1,3,1,1
+Starter 3 | sources,mirrors,targets,walls = 1,7,1,4
+Starter 4 | sources,mirrors,targets,walls = 2,8,2,4
+Starter 5 | sources,mirrors,targets,walls = 2,9,2,3
+Starter 6 | sources,mirrors,targets,walls = 3,12,3,6
+PASS starter EN / ZH / EN, layout 6 preserved
+edge Edg/159.0.4402.78 | isolated profile | page network offline
+Viewport 474x320 DPR 1.51 mouse
+file:// reference only | engine.js game.js index.html landscape.js languages.js levels.js observatory.js optics-art.js style.css
+L1 cold start DPR 1.51 | initial | canvas 300x300
+L1 beam above/below red channel = 29/254 | down
+L1 cold start DPR 1.51 | turn | canvas 300x300
+L1 beam above/below red channel = 255/28 | up
+L1 cold start DPR 1.51 | undo | canvas 300x300
+L1 beam above/below red channel = 29/255 | down
+L1 cold start DPR 1.51 | turn again | canvas 300x300
+L1 beam above/below red channel = 255/28 | up
+L1 cold start DPR 1.51 | reset | canvas 300x300
+L1 beam above/below red channel = 29/255 | down
+edge Edg/159.0.4402.78 | isolated profile | page network offline
+Viewport 474x320 DPR 1.5 mouse
+file:// reference only | engine.js game.js index.html landscape.js languages.js levels.js observatory.js optics-art.js style.css
+L1 cold start DPR 1.5 | initial | canvas 298x298
+L1 beam above/below red channel = 34/255 | down
+L1 cold start DPR 1.5 | turn | canvas 298x298
+L1 beam above/below red channel = 255/34 | up
+L1 cold start DPR 1.5 | undo | canvas 298x298
+L1 beam above/below red channel = 34/255 | down
+L1 cold start DPR 1.5 | turn again | canvas 298x298
+L1 beam above/below red channel = 255/34 | up
+L1 cold start DPR 1.5 | reset | canvas 298x298
+L1 beam above/below red channel = 34/255 | down
+edge Edg/159.0.4402.78 | isolated profile | page network offline
+Viewport 1440x900 DPR 1 mouse
+file:// reference only | engine.js game.js index.html landscape.js languages.js levels.js observatory.js optics-art.js style.css
+L1 start | steps=0 lit=0/1 next=locked
+L1 H ignored by default | steps=0 lit=0/1 next=locked
+Hints on | board counters, history and gate unchanged
+L1 hint | steps=0 lit=0/1 next=locked
+PASS L1 EN / ZH / EN, counters and permissions intact
+L1 empty/source/receiver/disabled buttons | steps=0 lit=0/1 next=locked
+L1 beam above/below red channel = 39/255 | down
+L1 eight rotation samples, relative ms = 0,37,94,106,156,225,237,287 | largest rAF interval ms = 68.7
+L1 turn | steps=1 lit=1/1 next=open
+L1 beam above/below red channel = 255/38 | up
+L1 undo | steps=0 lit=0/1 next=locked
+L1 beam above/below red channel = 39/255 | down
+L1 twice | steps=2 lit=0/1 next=locked
+L1 undo second | steps=1 lit=1/1 next=open
+L1 reset after win | steps=0 lit=0/1 next=locked
+L1 held Enter once | steps=1 lit=1/1 next=open
+L1 keyboard undo | steps=0 lit=0/1 next=locked
+L1 mirror 0 (2,2) | steps=1 lit=1/1 next=open
+L1 Finder Scope / Star in focus | restored
+L2 start | steps=0 lit=0/1 next=locked
+L2 beam above/below red channel = 38/255 | down
+L2 click (3,1) | steps=1 lit=0/1 next=locked
+L2 beam above/below red channel = 255/37 | up
+L2 Enter restores (3,1) without solving | steps=2 lit=0/1 next=locked
+L2 beam above/below red channel = 38/255 | down
+L2 mixed input reset | steps=0 lit=0/1 next=locked
+L2 hint then Space | steps=1 lit=0/1 next=locked
+L2 cycle to next mirror | steps=2 lit=1/1 next=open
+L2 keyboard reset | steps=0 lit=0/1 next=locked
+L2 mirror 2 (3,1) | steps=1 lit=0/1 next=locked
+L2 mirror 0 (1,1) | steps=2 lit=1/1 next=open
+L2 Mirror Mount / Mirror aligned | restored
+L3 start | steps=0 lit=0/1 next=locked
+L3 tempting last mirror | steps=1 lit=0/1 next=locked
+L3 false branch locked | steps=1 lit=0/1 next=locked
+L3 branch reset | steps=0 lit=0/1 next=locked
+L3 wall | steps=0 lit=0/1 next=locked
+L3 before reset | steps=1 lit=0/1 next=locked
+Hints off | board counters, history and gate unchanged
+L3 H ignored after clearing an active hint | steps=1 lit=0/1 next=locked
+PASS L3 EN / ZH / EN, counters and permissions intact
+L3 history survived language change | steps=0 lit=0/1 next=locked
+L3 midway reset | steps=0 lit=0/1 next=locked
+L3 mirror 2 (2,1) | steps=1 lit=0/1 next=locked
+L3 mirror 0 (1,1) | steps=2 lit=0/1 next=locked
+L3 mirror 1 (1,4) | steps=3 lit=1/1 next=open
+L3 Observatory Dome / Shutters open | restored
+L4 start | steps=0 lit=0/2 next=locked
+L4 first receiver | steps=1 lit=1/2 next=locked
+PASS L4 EN / ZH / EN, counters and permissions intact
+L4 extinguish | steps=2 lit=0/2 next=locked
+L4 only second; cannot advance | steps=3 lit=1/2 next=locked
+L4 right receiver remains lit | steps=4 lit=1/2 next=locked
+L4 both beams at one receiver | steps=5 lit=1/2 next=locked
+L4 both | steps=6 lit=2/2 next=open
+L4 reset both | steps=0 lit=0/2 next=locked
+L4 mirror 2 (2,2) | steps=1 lit=0/2 next=locked
+L4 mirror 6 (4,5) | steps=2 lit=0/2 next=locked
+L4 mirror 3 (2,3) | steps=3 lit=1/2 next=locked
+L4 mirror 7 (4,6) | steps=4 lit=2/2 next=open
+L4 Binary Clock / Orbits aligned | restored
+L5 start | steps=0 lit=1/2 next=locked
+L5 opposing beams | steps=1 lit=0/2 next=locked
+L5 reset with one lit | steps=0 lit=1/2 next=locked
+L5 mirror 7 (5,3) | steps=1 lit=0/2 next=locked
+L5 mirror 1 (1,3) | steps=2 lit=0/2 next=locked
+L5 mirror 4 (3,1) | steps=3 lit=1/2 next=locked
+L5 mirror 2 (1,4) | steps=4 lit=1/2 next=locked
+L5 mirror 6 (5,1) | steps=5 lit=2/2 next=open
+L5 Armillary Sphere / Rings in motion | restored
+L5 break shared mirror 4 | steps=6 lit=0/2 next=locked
+L5 gate still locked | steps=6 lit=0/2 next=locked
+L5 restore shared mirror 4 | steps=5 lit=2/2 next=open
+L6 start | steps=0 lit=2/3 next=locked
+Hints on | board counters, history and gate unchanged
+L6 final hint does not turn | steps=0 lit=2/3 next=locked
+L6 follow final hint | steps=1 lit=1/3 next=locked
+L6 undo to original two lights | steps=0 lit=2/3 next=locked
+Viewport 1024x600 DPR 1 mouse
+L6 resized hit | steps=1 lit=1/3 next=locked
+L6 resized undo | steps=0 lit=2/3 next=locked
+Viewport 1280x720 DPR 1 mouse
+L6 resized hit | steps=1 lit=1/3 next=locked
+L6 resized undo | steps=0 lit=2/3 next=locked
+Viewport 2560x1080 DPR 1 mouse
+L6 resized hit | steps=1 lit=1/3 next=locked
+L6 resized undo | steps=0 lit=2/3 next=locked
+Viewport 1440x900 DPR 1 mouse
+L6 resized hit | steps=1 lit=1/3 next=locked
+L6 resized undo | steps=0 lit=2/3 next=locked
+L6 mirror 5 (4,1) | steps=1 lit=1/3 next=locked
+L6 mirror 9 (5,4) | steps=2 lit=1/3 next=locked
+L6 mirror 1 (1,5) | steps=3 lit=1/3 next=locked
+L6 mirror 10 (5,5) | steps=4 lit=1/3 next=locked
+L6 mirror 4 (3,6) | steps=5 lit=2/3 next=locked
+L6 mirror 6 (4,2) | steps=6 lit=3/3 next=open
+L6 Great Refractor / Star chart complete | restored
+PASS L6 EN / ZH / EN, counters and permissions intact
+L6 break shared mirror 1 | steps=7 lit=1/3 next=locked
+L6 gate still locked | steps=7 lit=1/3 next=locked
+L6 restore shared mirror 1 | steps=6 lit=3/3 next=open
+L6 break shared mirror 4 | steps=7 lit=1/3 next=locked
+L6 gate still locked | steps=7 lit=1/3 next=locked
+L6 restore shared mirror 4 | steps=6 lit=3/3 next=open
+L6 break shared mirror 9 | steps=7 lit=1/3 next=locked
+L6 gate still locked | steps=7 lit=1/3 next=locked
+L6 restore shared mirror 9 | steps=6 lit=3/3 next=open
+Hints off | board counters, history and gate unchanged
+L6 disable after solving | steps=6 lit=3/3 next=open
+Hints on | board counters, history and gate unchanged
+L6 enable after solving | steps=6 lit=3/3 next=open
+L6 final reset | steps=0 lit=2/3 next=locked
+L6 reverse order win | steps=6 lit=3/3 next=open
+L6 reset alternate order | steps=0 lit=2/3 next=locked
+L6 mirror 5 (4,1) | steps=1 lit=1/3 next=locked
+L6 mirror 9 (5,4) | steps=2 lit=1/3 next=locked
+L6 mirror 1 (1,5) | steps=3 lit=1/3 next=locked
+L6 mirror 10 (5,5) | steps=4 lit=1/3 next=locked
+L6 mirror 4 (3,6) | steps=5 lit=2/3 next=locked
+L6 mirror 6 (4,2) | steps=6 lit=3/3 next=open
+PASS mouse L1-L6, restart to L1, no page exceptions, failed loads or foreign resources
+edge Edg/159.0.4402.78 | isolated profile | page network offline
+Viewport 390x844 DPR 2 emulated touch
+file:// reference only | engine.js game.js index.html landscape.js languages.js levels.js observatory.js optics-art.js style.css
+L1 start | steps=0 lit=0/1 next=locked
+L1 H ignored by default | steps=0 lit=0/1 next=locked
+Hints on | board counters, history and gate unchanged
+L1 hint | steps=0 lit=0/1 next=locked
+PASS L1 EN / ZH / EN, counters and permissions intact
+L1 empty/source/receiver/disabled buttons | steps=0 lit=0/1 next=locked
+L1 beam above/below red channel = 39/255 | down
+L1 turn | steps=1 lit=1/1 next=open
+L1 beam above/below red channel = 255/37 | up
+L1 undo | steps=0 lit=0/1 next=locked
+L1 beam above/below red channel = 39/255 | down
+L1 twice | steps=2 lit=0/1 next=locked
+L1 undo second | steps=1 lit=1/1 next=open
+L1 reset after win | steps=0 lit=0/1 next=locked
+L1 mirror 0 (2,2) | steps=1 lit=1/1 next=open
+L1 Finder Scope / Star in focus | restored
+L2 start | steps=0 lit=0/1 next=locked
+L2 mirror 2 (3,1) | steps=1 lit=0/1 next=locked
+L2 mirror 0 (1,1) | steps=2 lit=1/1 next=open
+L2 Mirror Mount / Mirror aligned | restored
+L3 start | steps=0 lit=0/1 next=locked
+L3 tempting last mirror | steps=1 lit=0/1 next=locked
+L3 false branch locked | steps=1 lit=0/1 next=locked
+L3 branch reset | steps=0 lit=0/1 next=locked
+L3 wall | steps=0 lit=0/1 next=locked
+L3 before reset | steps=1 lit=0/1 next=locked
+Hints off | board counters, history and gate unchanged
+L3 H ignored after clearing an active hint | steps=1 lit=0/1 next=locked
+PASS L3 EN / ZH / EN, counters and permissions intact
+L3 history survived language change | steps=0 lit=0/1 next=locked
+L3 midway reset | steps=0 lit=0/1 next=locked
+L3 mirror 2 (2,1) | steps=1 lit=0/1 next=locked
+L3 mirror 0 (1,1) | steps=2 lit=0/1 next=locked
+L3 mirror 1 (1,4) | steps=3 lit=1/1 next=open
+L3 Observatory Dome / Shutters open | restored
+L4 start | steps=0 lit=0/2 next=locked
+L4 first receiver | steps=1 lit=1/2 next=locked
+PASS L4 EN / ZH / EN, counters and permissions intact
+L4 extinguish | steps=2 lit=0/2 next=locked
+L4 only second; cannot advance | steps=3 lit=1/2 next=locked
+L4 right receiver remains lit | steps=4 lit=1/2 next=locked
+L4 both beams at one receiver | steps=5 lit=1/2 next=locked
+L4 both | steps=6 lit=2/2 next=open
+L4 reset both | steps=0 lit=0/2 next=locked
+L4 mirror 2 (2,2) | steps=1 lit=0/2 next=locked
+L4 mirror 6 (4,5) | steps=2 lit=0/2 next=locked
+L4 mirror 3 (2,3) | steps=3 lit=1/2 next=locked
+L4 mirror 7 (4,6) | steps=4 lit=2/2 next=open
+L4 Binary Clock / Orbits aligned | restored
+L5 start | steps=0 lit=1/2 next=locked
+L5 opposing beams | steps=1 lit=0/2 next=locked
+L5 reset with one lit | steps=0 lit=1/2 next=locked
+L5 mirror 7 (5,3) | steps=1 lit=0/2 next=locked
+L5 mirror 1 (1,3) | steps=2 lit=0/2 next=locked
+L5 mirror 4 (3,1) | steps=3 lit=1/2 next=locked
+L5 mirror 2 (1,4) | steps=4 lit=1/2 next=locked
+L5 mirror 6 (5,1) | steps=5 lit=2/2 next=open
+L5 Armillary Sphere / Rings in motion | restored
+L5 break shared mirror 4 | steps=6 lit=0/2 next=locked
+L5 gate still locked | steps=6 lit=0/2 next=locked
+L5 restore shared mirror 4 | steps=5 lit=2/2 next=open
+L6 start | steps=0 lit=2/3 next=locked
+Hints on | board counters, history and gate unchanged
+L6 final hint does not turn | steps=0 lit=2/3 next=locked
+L6 follow final hint | steps=1 lit=1/3 next=locked
+L6 undo to original two lights | steps=0 lit=2/3 next=locked
+Viewport 320x568 DPR 2 emulated touch
+L6 resized hit | steps=1 lit=1/3 next=locked
+L6 resized undo | steps=0 lit=2/3 next=locked
+Viewport 568x320 DPR 2 emulated touch
+L6 resized hit | steps=1 lit=1/3 next=locked
+L6 resized undo | steps=0 lit=2/3 next=locked
+Viewport 844x390 DPR 2 emulated touch
+L6 resized hit | steps=1 lit=1/3 next=locked
+L6 resized undo | steps=0 lit=2/3 next=locked
+Viewport 1080x2340 DPR 1 emulated touch
+L6 resized hit | steps=1 lit=1/3 next=locked
+L6 resized undo | steps=0 lit=2/3 next=locked
+Viewport 390x844 DPR 2 emulated touch
+L6 resized hit | steps=1 lit=1/3 next=locked
+L6 resized undo | steps=0 lit=2/3 next=locked
+L6 mirror 5 (4,1) | steps=1 lit=1/3 next=locked
+L6 mirror 9 (5,4) | steps=2 lit=1/3 next=locked
+L6 mirror 1 (1,5) | steps=3 lit=1/3 next=locked
+L6 mirror 10 (5,5) | steps=4 lit=1/3 next=locked
+L6 mirror 4 (3,6) | steps=5 lit=2/3 next=locked
+L6 mirror 6 (4,2) | steps=6 lit=3/3 next=open
+L6 Great Refractor / Star chart complete | restored
+PASS L6 EN / ZH / EN, counters and permissions intact
+L6 break shared mirror 1 | steps=7 lit=1/3 next=locked
+L6 gate still locked | steps=7 lit=1/3 next=locked
+L6 restore shared mirror 1 | steps=6 lit=3/3 next=open
+L6 break shared mirror 4 | steps=7 lit=1/3 next=locked
+L6 gate still locked | steps=7 lit=1/3 next=locked
+L6 restore shared mirror 4 | steps=6 lit=3/3 next=open
+L6 break shared mirror 9 | steps=7 lit=1/3 next=locked
+L6 gate still locked | steps=7 lit=1/3 next=locked
+L6 restore shared mirror 9 | steps=6 lit=3/3 next=open
+Hints off | board counters, history and gate unchanged
+L6 disable after solving | steps=6 lit=3/3 next=open
+Hints on | board counters, history and gate unchanged
+L6 enable after solving | steps=6 lit=3/3 next=open
+L6 final reset | steps=0 lit=2/3 next=locked
+L6 reverse order win | steps=6 lit=3/3 next=open
+L6 reset alternate order | steps=0 lit=2/3 next=locked
+L6 mirror 5 (4,1) | steps=1 lit=1/3 next=locked
+L6 mirror 9 (5,4) | steps=2 lit=1/3 next=locked
+L6 mirror 1 (1,5) | steps=3 lit=1/3 next=locked
+L6 mirror 10 (5,5) | steps=4 lit=1/3 next=locked
+L6 mirror 4 (3,6) | steps=5 lit=2/3 next=locked
+L6 mirror 6 (4,2) | steps=6 lit=3/3 next=open
+Viewport 844x390 DPR 2 emulated touch
+PASS touch L1-L6, restart to L1, no page exceptions, failed loads or foreign resources
+PASS edge offline browser checks

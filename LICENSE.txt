@@ -1,0 +1,16 @@
+PRISM RELAY
+License for original project materials
+
+The party delivering this project is the Licensor. The licensees are the commissioning client (the Client) and the service providers the Client designates for training, evaluation, development and review on this project.
+
+To the extent the Licensor holds the necessary rights, the Licensor grants the Client a worldwide, long-term, non-exclusive license to exercise the rights below without additional license fees. The Client may exercise these rights directly or authorize the designated service providers to exercise them on its behalf.
+
+1. Copy, store, run, display, distribute and make the delivered materials publicly available. The Client may separate the task description, starter project and reference implementation and use them to create or expand datasets, evaluation sets and task banks.
+
+2. Use some or all of the materials for AI model training, fine-tuning, validation, testing, evaluation and benchmarking. For these purposes, the Client may process source code, text, images, interaction records and test data.
+
+3. Rewrite, adapt, process, translate, annotate, crop, combine, modify and further develop the materials. This right of adaptation and further processing includes the right to create, use, publish and commercialize derivative works and outputs, including trained models and evaluation results.
+
+This license covers the task description written for this project, original levels, starter project, reference game, programmatically generated artwork, tests, verification scripts, documentation, run logs and game screenshots produced for this project. AI assisted in production. See SOURCES.csv for details by file. This license imposes no additional restrictions on uses that require no permission under applicable law.
+
+The runtime environment supplies the browser, operating system, Node.js and system fonts. They are excluded from this package and remain subject to their own licenses. Product names identify compatibility only. Exercising these rights requires no access to the Licensor's private accounts, keys or online services.

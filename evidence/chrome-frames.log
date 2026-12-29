@@ -1,0 +1,17 @@
+v22.24.0 win32 x64
+chrome Chrome/159.0.8154.113 | isolated profile | page network offline
+Viewport 1440x900 DPR 1 mouse
+file:// reference only | engine.js game.js index.html landscape.js languages.js levels.js observatory.js optics-art.js style.css
+Turn 1 | callbacks=8 max_ms=143.7
+Undo 1 | callbacks=47 max_ms=18.8
+Turn 2 | callbacks=49 max_ms=6.4
+Undo 2 | callbacks=48 max_ms=12.4
+Turn 3 | callbacks=48 max_ms=12.5
+Undo 3 | callbacks=48 max_ms=12.5
+Turn 4 | callbacks=48 max_ms=12.4
+Undo 4 | callbacks=48 max_ms=12.5
+Turn 5 | callbacks=48 max_ms=12.5
+Undo 5 | callbacks=47 max_ms=18.8
+Turn 6 | callbacks=49 max_ms=6.4
+Undo 6 | callbacks=48 max_ms=12.5
+300 ms per action | intervals=524 median_ms=6.3 p95_ms=6.4 max_ms=143.7 above_50ms=2

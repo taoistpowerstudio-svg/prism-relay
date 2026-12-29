@@ -1,0 +1,18 @@
+chrome Chrome/159.0.8154.113 | isolated profile | page network offline
+v22.24.0 win32 x64
+Viewport 1440x900 DPR 1 mouse
+file:// reference only | engine.js game.js index.html landscape.js languages.js levels.js observatory.js optics-art.js style.css
+L1 samples_ms=3,246,553,953,1190 different=4 | before=93a623c9c097c28a,809a41c987bc228f restored=2e879e50c92fd652,bcf07e92879dc09a
+PASS L1 interrupt, undo, static pose, reset, and lights retained
+L2 samples_ms=4,248,554,954,1192 different=4 | before=a3f6f41885c1d8e4,bcf07e92879dc09a restored=d4135147756fb8e7,014d402f4117e7ce
+PASS L2 interrupt, undo, static pose, reset, and lights retained
+L3 front window | sampled=189 first_lit=60 obscured=0
+L3 samples_ms=3,247,553,953,1191 different=4 | before=eaa628b8326fb5e5,014d402f4117e7ce restored=96513da4004e0151,a6a75016b4955d35
+PASS L3 interrupt, undo, static pose, reset, and lights retained
+L4 samples_ms=3,247,553,954,1191 different=4 | before=32a7b0a951ec4251,a6a75016b4955d35 restored=57d1b3bda494f24f,5e239829b56e06fd
+PASS L4 interrupt, undo, static pose, reset, and lights retained
+L5 samples_ms=3,247,553,953,1191 different=4 | before=75981edf1d02de30,5e239829b56e06fd restored=f230c7f9ebad7ece,1775b13c8c9bad11
+PASS L5 interrupt, undo, static pose, reset, and lights retained
+L6 samples_ms=3,247,553,953,1916 different=5 | before=bbf2a96c4c6a5b73,1775b13c8c9bad11 restored=77be75e979c13bdd,d7736a9af69c6786
+PASS L6 interrupt, undo, static pose, reset, and replay
+PASS 6 different machines, 7 night sky states, all restoration and rollback checks

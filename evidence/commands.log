@@ -1,0 +1,12 @@
+node -v
+v22.24.0
+node --test | exit=0 | stderr_bytes=0 | stdout=evidence/node-test.log
+node --test qa/hints.cjs | exit=0 | stderr_bytes=0 | stdout=evidence/hints.log
+node qa/mutations.cjs | exit=0 | stderr_bytes=0 | stdout=evidence/mutations.log
+node qa/difficulty.cjs | exit=0 | stderr_bytes=0 | stdout=evidence/difficulty.log
+node qa/frames.cjs chrome | exit=0 | stderr_bytes=0 | stdout=evidence/chrome-frames.log
+node qa/frames.cjs edge | exit=0 | stderr_bytes=0 | stdout=evidence/edge-frames.log
+node qa/browser.cjs chrome evidence/screens | exit=0 | stderr_bytes=0 | stdout=evidence/chrome.log
+node qa/browser.cjs edge | exit=0 | stderr_bytes=0 | stdout=evidence/edge.log
+node qa/restoration.cjs chrome evidence/motion | exit=0 | stderr_bytes=0 | stdout=evidence/chrome-restoration.log
+node qa/restoration.cjs edge | exit=0 | stderr_bytes=0 | stdout=evidence/edge-restoration.log

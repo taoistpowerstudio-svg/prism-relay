@@ -1,0 +1,16 @@
+Node v22.24.0 | RC3 design assertions | all orientations and directed single turns
+L1 | states=2 directed_edges=2 winners=1 min=1 lit_start=0 shared=0 reachable_mirrors=1/1 walls_hit=0/0
+  last unused: 2 reachable / 1 winning | keep lit paths: 2 reachable / 1 winning | no count drop: 2 reachable / 1 winning | required receiver transfers=0
+L2 | states=8 directed_edges=24 winners=1 min=2 lit_start=0 shared=0 reachable_mirrors=3/3 walls_hit=0/1
+  last unused: 3 reachable / 1 winning | keep lit paths: 8 reachable / 1 winning | no count drop: 8 reachable / 1 winning | required receiver transfers=0
+L3 | states=128 directed_edges=896 winners=8 min=3 lit_start=0 shared=0 reachable_mirrors=7/7 walls_hit=4/4
+  last unused: 8 reachable / 0 winning | keep lit paths: 128 reachable / 8 winning | no count drop: 128 reachable / 8 winning | required receiver transfers=0
+  L3 keep the initial branch: 64 reachable / 0 winning
+L4 | states=256 directed_edges=2048 winners=8 min=4 lit_start=0 shared=0 reachable_mirrors=8/8 walls_hit=4/4
+  last unused: 8 reachable / 0 winning | keep lit paths: 256 reachable / 8 winning | no count drop: 256 reachable / 8 winning | required receiver transfers=0
+  L4 keep the tempting first receiver: 4 reachable / 0 winning
+L5 | states=512 directed_edges=4608 winners=1 min=5 lit_start=1 shared=1 reachable_mirrors=9/9 walls_hit=3/3
+  last unused: 12 reachable / 0 winning | keep lit paths: 16 reachable / 0 winning | no count drop: 16 reachable / 0 winning | required receiver transfers=1
+L6 | states=4096 directed_edges=49152 winners=1 min=6 lit_start=2 shared=3 reachable_mirrors=12/12 walls_hit=6/6
+  last unused: 2 reachable / 0 winning | keep lit paths: 8 reachable / 0 winning | no count drop: 24 reachable / 0 winning | required receiver transfers=2
+PASS RC3 all strategy branches, traps, reachability and transfers
