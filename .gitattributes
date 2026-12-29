@@ -1,0 +1,2 @@
+# Preserve the exact delivered bytes on checkout, including UTF-8 logs.
+* -text
